@@ -106,6 +106,9 @@
                 # on MSRV while regular project checks use current stable.
                 rustToolchains.msrv
                 pkgs.cargo-semver-checks
+                # Building rustdoc for the crate links dependency build
+                # scripts, which needs a C compiler in PATH.
+                pkgs.stdenv.cc
               ];
               text = ''
                 def main [...args: string] {
