@@ -118,6 +118,20 @@
                 }
               '';
             };
+
+            publishCheck = pkgs.writeNushellApplication {
+              name = "check-cargo-publish";
+              runtimeInputs = [
+                rustToolchains.stable
+                # cargo publish --dry-run verifies the package by building it.
+                pkgs.stdenv.cc
+              ];
+              text = ''
+                def main [...args: string] {
+                  ^cargo publish --dry-run --allow-dirty ...$args
+                }
+              '';
+            };
           in
           {
             treefmt = {
@@ -140,6 +154,7 @@
             packages = {
               default = package;
               check-cargo-semver = semverCheck;
+              check-cargo-publish = publishCheck;
             };
 
             checks = {
