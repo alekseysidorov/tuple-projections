@@ -25,7 +25,7 @@ pub fn impl_left_projections(input: TokenStream) -> TokenStream {
     quote!(#implementations).into()
 }
 
-/// Derives [`tuple_projections::TupleRepr`] and the corresponding projections.
+/// Derives the `TupleRepr` implementation and the corresponding projections.
 #[proc_macro_derive(TupleProjection)]
 pub fn derive_tuple_projection(input: TokenStream) -> TokenStream {
     let input = parse_macro_input!(input as DeriveInput);
