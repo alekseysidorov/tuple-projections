@@ -13,10 +13,11 @@ categories = ["data-structures", "no-std"]
 
 [dependencies]
 include-utils.workspace = true
-tuple-projections-derive.workspace = true
+
+tuple-projections-derive = { path = "../tuple-projections-derive", version = "0.1.3" }
 
 [dev-dependencies]
-foundationdb-tuple.workspace = true
+foundationdb-tuple = { version = "0.11", default-features = false }
 trybuild.workspace = true
 
 [lints]
