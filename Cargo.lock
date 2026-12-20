@@ -16,9 +16,9 @@ checksum = "00d174d5400e5e8fd687ad1049e2f578285fa914201b1af7e8b112a4546bd826"
 
 [[package]]
 name = "foundationdb-tuple"
-version = "0.11.0"
+version = "0.12.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3c5262f7a16bddd129d31d96d09de25dee2295ce7cccaa7ed6b212f391819c64"
+checksum = "8913e6f142c7946cddeca7de199ba3bdbec2f44f73db630bfb36b555184974f4"
 dependencies = [
  "memchr",
 ]
