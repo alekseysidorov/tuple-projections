@@ -17,7 +17,7 @@ include-utils.workspace = true
 tuple-projections-derive = { path = "../tuple-projections-derive", version = "0.1.3" }
 
 [dev-dependencies]
-foundationdb-tuple = { version = "0.11", default-features = false }
+foundationdb-tuple = { version = "0.12", default-features = false }
 trybuild.workspace = true
 
 [lints]
